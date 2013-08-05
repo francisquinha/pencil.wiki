@@ -1,0 +1,1 @@
+Pencil2D is written in C++ and Qt Framework.
