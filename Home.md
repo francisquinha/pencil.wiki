@@ -2,7 +2,7 @@
 
 This wiki is for Pencil2D **development**, if you're just looking for help *using* Pencil2D, please visit [User Manual][1] and [User Forum][2]
 
-### How to start
+## Getting Started
 * [Build Guide for Windows & Mac OS X](http://www.pencil2d.org/wiki/tutorials/how-to-build-pencil-step-by-step/)
 * [Build Linux Packages](https://github.com/pencil2d/pencil/wiki/Building-Linux-Packages)
 
