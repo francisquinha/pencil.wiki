@@ -2,6 +2,8 @@ So my rough ideas are the following. Split everything into qt/widgets stuff on o
 
 The different parts communicate mostly through signals and slots, and can thus be wired by a parent object. In this case I think the editor class is a good place to start.
 
+![](http://i.imgur.com/5cJE7TU.jpg)
+
 I figure we should have something like the following classes:
 
 ### Scribble Area
