@@ -1,6 +1,6 @@
 # Welcome to Pencil2D development wiki
 
-This wiki is for Pencil2D **development**, if you're just looking for help *using* Pencil2D, please visit [User Forum][2]
+This wiki is for Pencil2D **development**, if you're just looking for help *using* Pencil2D, please visit [Pencil2D User Forum][2]
 
 ## Getting Started
 
