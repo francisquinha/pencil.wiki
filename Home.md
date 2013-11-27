@@ -8,7 +8,7 @@ This wiki is for Pencil2D **development**, if you're just looking for help *usin
 
 ## Development
 
-* [[Things to do]]
+* [[Task list]]
 * [[Roadmap]]
 
 [1]: http://www.pencil2d.org/wiki/user-manual/ "Pencil2D User Manual"
