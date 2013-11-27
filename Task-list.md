@@ -1,0 +1,11 @@
+- Smudge tool 
+- Free transform tool
+- Porting mypaint brush engine? (ScribbleArea is quite clean now.)
+- Use standard SVG format for vector layer.
+- H264 video exporter (ffmpeg)
+- Preview window.
+- The dimensions of the export is different when zoom-in
+- File doesn't size down when you remove stuff.
+- Bucket tool
+- Always show export dimension.
+- default setting for Camera layer
