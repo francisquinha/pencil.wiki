@@ -4,7 +4,7 @@ Welcome! This wiki is for Pencil2D **development**, if you're just looking for h
 
 ## Getting Started
 
-* [[Build and run Pencil2D|Build]] 
+* [[Build Pencil2D|Build]] 
 
 ## Development
 
